@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Ugarit International School</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">
+    <img class="logo1" src="img stock for project/logo/Ugarit.png">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="Homewithnav.html">Home</a></li>
+    <li><a href="curriculum.html">Curriculum</a></li>
+    <li><a href="wwa.html">Who We Are</a></li>
+
+    <li class="dropdown">
+      <a href="#" class="nav-item">Gallery <span class="arrow1">˅</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="gallery.html">Photos</a></li>
+        <li><a href="video.html">Videos</a></li>
+      </ul>
+    </li>
+
+    <li><a href="about.html">About Us</a></li>
+  </ul>
+
+  <div class="apply-btn"> <a href="apply.html"> <span class="text">APPLY HERE</span>
+    <span class="arrow">→</span></a>
+   
+  </div>
+</nav>
+
+<section class="gallery-hero">
+  <h1>School Gallery</h1>
+  <p>Explore moments from life at Ugarit International School</p>
+</section>
+
+<section class="gallery-section">
+  <div class="gallery-container">
+
+    <div class="gallery-grid">
+      <img src="img stock for project/What's happening/kids.webp">
+      <img src="img stock for project/What's happening/food.jpg">
+      <img src="img stock for project/What's happening/kameron-science-fair-2012.jpg">
+      <img src="img stock for project/Who we are/teamleader1.jpg">
+      <img src="img stock for project/Who we are/teamleader2.jpg">
+      <img src="img stock for project/Who we are/director.jpg">
+    </div>
+
+  </div>
+</section>
+
+<section class="gallery-upload">
+  <div class="gallery-upload-box">
+
+    <h2>Share a Photo</h2>
+
+    <div class="gallery-form">
+
+      <div class="gallery-field">
+        <label>Your Name *</label>
+        <input type="text" class="gallery-input">
+      </div>
+
+      <div class="gallery-field">
+        <label>Email *</label>
+        <input type="email" class="gallery-input">
+      </div>
+
+      <div class="gallery-field">
+        <label>Photo Description *</label>
+        <input type="text" class="gallery-input">
+      </div>
+
+      <button class="gallery-submit">Submit</button>
+
+      <div class="gallery-success">
+        ✓ Thank you! Your submission has been received.
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- END OF SECOND PART -->
+
+<footer class="footer">
+  <div class="foot">
+
+    <!-- LEFT -->
+    <div class="col first">
+      <p class="info">
+        Opposite to maroon Hospital,<br>
+        Tartous district, Tartous, Syria<br>
+        +963-333-555-213<br>
+        +963-541-535-199<br>
+        communication@ugaritis.edu.sy
+      </p>
+    </div>
+
+    <!-- CENTER -->
+   <div class="col second">
+        <h4>LINKS AND RESOURCES</h4>
+        <div class="link">
+            <a href="about.html">
+         <p>About Us</p>
+        </a>
+        <a href="pp.html"><p>Privacy Policy</p></a>
+        <a href="jot.html"><p>Join Our Team</p></a>
+           
+        </div>
+      </div>
+
+    <!-- RIGHT -->
+    <div class="col third">
+      <h4>Stay Connected</h4>
+      <div class="logos">
+        <img src="images/instagram.png">
+        <img src="images/linkedin.png">
+        <img src="images/facebook.png">
+        <img src="images/youtube.png">
+      </div>
+    </div>
+
+  </div>
+</footer>
+<script>
+const gBtn = document.querySelector(".gallery-submit");
+const gSuccess = document.querySelector(".gallery-success");
+const gInputs = document.querySelectorAll(".gallery-input");
+
+gBtn.addEventListener("click", () => {
+  let valid = true;
+
+  gInputs.forEach(input => {
+    if (input.value.trim() === "") {
+      input.style.border = "2px solid red";
+      valid = false;
+    } else {
+      input.style.border = "1px solid #ccc";
+    }
+  });
+
+  if (valid) {
+    gSuccess.style.display = "block";
+  }
+});
+</script>
+</body>
+</html>
